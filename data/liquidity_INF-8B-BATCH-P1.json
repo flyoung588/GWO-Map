@@ -1,0 +1,23 @@
+{
+  "schema_version": "gwo.schedulable-liquidity.v0.1",
+  "run_id": "MAP-E00-RUN-002",
+  "class_id": "INF-8B-BATCH-P1",
+  "class_name": "8B Parameter Batch Inference · Profile 1",
+  "region_scope": "GLOBAL",
+  "as_of": "2026-08-31T13:35:08.637132+00:00",
+  "observed_candidate_offers": 53,
+  "observed_candidate_units": 11,
+  "metadata_probed_offers": 9,
+  "metadata_probed_units": 10,
+  "metadata_failure_domains": 8,
+  "metadata_domain_evidence": {
+    "OPERATOR": 9
+  },
+  "admitted_offers": 0,
+  "admitted_units": 0,
+  "schedulable_offers": 0,
+  "schedulable_units": 0,
+  "independent_schedulable_failure_domains": 0,
+  "liquidity_l_c_r_t": 0,
+  "boundary": "L(c,r,t) COUNTS ONLY FRESH ADMITTED RESERVABLE SUPPLY; OBSERVED AND METADATA-PROBED SUPPLY EXCLUDED"
+}
