@@ -1,0 +1,23 @@
+{
+  "schema_version": "gwo.compute-class-report.v0.1",
+  "run_id": "MAP-E00-RUN-002",
+  "class_id": "INF-8B-BATCH-P1",
+  "class_name": "8B Parameter Batch Inference · Profile 1",
+  "generated_at": "2026-08-31T12:49:13.032895+00:00",
+  "latest_snapshot_count": 3,
+  "observed_offer_count": 195,
+  "candidate_offer_count": 57,
+  "candidate_units": 15,
+  "metadata_probed_offer_count": 11,
+  "executable_probed_offer_count": 0,
+  "admitted_offer_count": 0,
+  "schedulable_units": 0,
+  "provider_candidate_counts": {
+    "runpod": 43,
+    "vast": 14
+  },
+  "excluded_reason_counts": {
+    "VRAM_BELOW_MINIMUM": 138
+  },
+  "boundary": "P0 METADATA PROBE ONLY; NO EXECUTABLE PROBE; NO ADMISSION; NO SCHEDULABLE CLAIM"
+}

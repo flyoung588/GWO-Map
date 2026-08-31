@@ -1,0 +1,19 @@
+.land {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+  opacity: 1;
+}
+
+.land .country {
+  fill: #132526;
+  stroke: #365051;
+  stroke-width: 0.55;
+  vector-effect: non-scaling-stroke;
+  transition: fill 0.2s;
+}
+
+.land .country:hover { fill: #193132; }
+.land .antarctica { fill: #0d1b1c; stroke: #293d3e; }

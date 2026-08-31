@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>GWO — Global Compute Map</title><link rel="stylesheet" href="./styles.css"><link rel="stylesheet" href="./basemap.css"><link rel="stylesheet" href="./history.css"><link rel="stylesheet" href="./capability.css"></head>
+<body>
+  <div class="shell">
+    <header>
+      <div class="brand"><span class="mark">GWO</span><span class="product">GLOBAL COMPUTE MAP</span><span class="alpha">ALPHA 0.1</span></div>
+      <nav><button class="mode active" data-mode="network">NETWORK</button><button class="mode" data-mode="operator">OPERATOR</button></nav>
+      <div class="live"><i></i> LIVE · READ ONLY</div>
+    </header>
+    <section class="boundary"><span>TRUTH BOUNDARY</span><strong>OBSERVED ONLY</strong><em>Not owned · Not admitted · Not schedulable</em></section>
+    <main>
+      <section class="map-panel">
+        <div class="metrics" id="metrics"></div>
+        <div class="map-head"><div><small>GLOBAL SUPPLY VIEW</small><h1>Machine compute, as observed now.</h1></div><div class="updated" id="updated">SYNCING</div></div>
+        <div class="world" id="world">
+          <svg class="land" id="worldMap" viewBox="0 0 1000 500" preserveAspectRatio="none" aria-label="Natural Earth world boundaries"></svg>
+          <div class="grid"></div><div id="clusters"></div>
+          <div class="unlocated" id="unlocated"></div>
+          <div class="legend"><span><i class="observed"></i>OBSERVED</span><span><i class="stale"></i>STALE / ERROR</span><span class="precision">● REGION-INFERRED LOCATION · NATURAL EARTH 1:110M</span></div>
+        </div>
+        <section class="history-panel">
+          <div class="history-head"><div><small>COMPUTE WEATHER · HISTORICAL REPLAY</small><h2>Supply, churn, price and freshness</h2></div><div class="ranges"><button class="range active" data-hours="1">1H</button><button class="range" data-hours="6">6H</button><button class="range" data-hours="24">24H</button></div></div>
+          <div class="history-boundary">READ-ONLY REPLAY · SNAPSHOTS + APPEND-ONLY EVENTS · NO PROVIDER CALLS</div>
+          <div class="charts"><div class="chart"><label>OBSERVED OFFERS</label><svg id="supplyChart" viewBox="0 0 600 150" preserveAspectRatio="none"></svg></div><div class="chart"><label>MEDIAN $ / GPU-HOUR</label><svg id="priceChart" viewBox="0 0 600 150" preserveAspectRatio="none"></svg></div></div>
+          <div class="history-foot"><div id="churnSummary"></div><div id="historyRange"></div></div>
+        </section>
+        <section class="capability-panel">
+          <div class="cap-head"><div><small>COMPUTE CLASS v0.1</small><h2 id="className">INF-8B-BATCH-P1</h2></div><span class="draft">DISCOVERY PROFILE</span></div>
+          <div class="funnel" id="capabilityFunnel"></div>
+          <div class="cap-foot"><span id="capProviders"></span><strong>METADATA-PROBED ≠ EXECUTABLE PROBED</strong></div>
+        </section>
+        <div class="operator-strip" id="operatorStrip"></div>
+      </section>
+      <aside>
+        <div class="aside-title"><span>FILTER SUPPLY</span><button id="reset">RESET</button></div>
+        <label>Provider</label><div class="chips" id="providerFilters"></div>
+        <label>GPU model</label><select id="gpuFilter"><option value="">All observed GPUs</option></select>
+        <label>Region contains</label><input id="regionFilter" placeholder="e.g. US, Korea, EU">
+        <label>Maximum $ / GPU-hour</label><input id="priceFilter" type="number" min="0" step="0.01" placeholder="Any visible price">
+        <label>Freshness</label><select id="freshFilter"><option value="all">All states</option><option value="fresh">Fresh only</option><option value="stale">Expired / stale</option></select>
+        <label>Evidence state</label><div class="evidence"><button class="selected">OBSERVED</button><button disabled>PROBED</button><button disabled>ADMITTED</button><button disabled>QUOTED</button><button disabled>RESERVED</button><button disabled>ACTIVE</button><button disabled>VERIFIED</button></div>
+        <div class="filter-result"><span>VISIBLE CLUSTERS</span><strong id="visibleCount">—</strong></div>
+        <p class="scope-note">Filters operate only on captured Canonical Offers. They never call a Provider API.</p>
+      </aside>
+    </main>
+  </div>
+  <div class="drawer" id="drawer"><button id="closeDrawer">×</button><div id="drawerBody"></div></div>
+  <script>window.GWO_STATIC_DATA=true;</script>
+  <script src="./app.js"></script>
+</body></html>

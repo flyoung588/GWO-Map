@@ -1,0 +1,1304 @@
+{
+  "run": {
+    "id": "MAP-E00-RUN-002",
+    "status": "RUNNING",
+    "started_at": "2026-08-31T11:00:47.738923+00:00",
+    "runtime_seconds": 6505,
+    "cycle_count": 22,
+    "planned_duration_seconds": 86400,
+    "spend_usd": 0,
+    "caught_errors": 0
+  },
+  "summary": {
+    "offers": 195,
+    "providers": 3,
+    "gpu_units": 128,
+    "regions": 51,
+    "fresh_offers": 195,
+    "unlocated_offers": 57,
+    "gpu_models": 101,
+    "min_price": 0.04005555555555556,
+    "max_price": 6.94
+  },
+  "providers": [
+    {
+      "id": "akash",
+      "status": "HEALTHY",
+      "offers": 46,
+      "age_seconds": 205,
+      "latency_ms": 1269.833166999888,
+      "canonical_hash": "7e7df6931225b6a54681c5e51a602caa7778b8d5d74b13facde5a3155624df60",
+      "observed_at": "2026-08-31T12:45:47.876168+00:00"
+    },
+    {
+      "id": "runpod",
+      "status": "HEALTHY",
+      "offers": 49,
+      "age_seconds": 204,
+      "latency_ms": 1352.2735419974197,
+      "canonical_hash": "c1a1b2794dca5c0b248bb1242a33a3d826ab13a91df3542e2a46e1c14446c72a",
+      "observed_at": "2026-08-31T12:45:49.256200+00:00"
+    },
+    {
+      "id": "vast",
+      "status": "HEALTHY",
+      "offers": 100,
+      "age_seconds": 202,
+      "latency_ms": 1619.9956249984098,
+      "canonical_hash": "58d19c12f00792dc05d63e500d4f1dd797286f4cdb4554a435a2e32125fa9978",
+      "observed_at": "2026-08-31T12:45:50.620111+00:00"
+    }
+  ],
+  "clusters": [
+    {
+      "id": "akash:akash15ksejj7g4su7ljufsg0a8eglvkje94z8qsh68a::US",
+      "provider": "akash:akash15ksejj7g4su7ljufsg0a8eglvkje94z8qsh68a",
+      "region": "US",
+      "lat": 38,
+      "lon": -97,
+      "location_precision": "REGION_INFERRED",
+      "offers": 1,
+      "units": 0,
+      "models": [
+        "RTX4090"
+      ],
+      "min_price": null,
+      "fresh": 1,
+      "evidence": "OBSERVED"
+    },
+    {
+      "id": "akash:akash15tl6v6gd0nte0syyxnv57zmmspgju4c3xfmdhk::US",
+      "provider": "akash:akash15tl6v6gd0nte0syyxnv57zmmspgju4c3xfmdhk",
+      "region": "US",
+      "lat": 38,
+      "lon": -97,
+      "location_precision": "REGION_INFERRED",
+      "offers": 1,
+      "units": 0,
+      "models": [
+        "NVIDIA_T4"
+      ],
+      "min_price": null,
+      "fresh": 1,
+      "evidence": "OBSERVED"
+    },
+    {
+      "id": "akash:akash175llqyjvxfle9qwt740vm46772dzaznpzgm576::US",
+      "provider": "akash:akash175llqyjvxfle9qwt740vm46772dzaznpzgm576",
+      "region": "US",
+      "lat": 38,
+      "lon": -97,
+      "location_precision": "REGION_INFERRED",
+      "offers": 1,
+      "units": 0,
+      "models": [
+        "P40"
+      ],
+      "min_price": null,
+      "fresh": 1,
+      "evidence": "OBSERVED"
+    },
+    {
+      "id": "akash:akash1m3eada72k5md56ywp48ef7yjpxmfajwe063nke::US",
+      "provider": "akash:akash1m3eada72k5md56ywp48ef7yjpxmfajwe063nke",
+      "region": "US",
+      "lat": 38,
+      "lon": -97,
+      "location_precision": "REGION_INFERRED",
+      "offers": 1,
+      "units": 0,
+      "models": [
+        "NVIDIA_A100"
+      ],
+      "min_price": null,
+      "fresh": 1,
+      "evidence": "OBSERVED"
+    },
+    {
+      "id": "akash:akash172k755dd82elslzcgkgtk3ux5ytdqvx5wq2a98::US",
+      "provider": "akash:akash172k755dd82elslzcgkgtk3ux5ytdqvx5wq2a98",
+      "region": "US",
+      "lat": 38,
+      "lon": -97,
+      "location_precision": "REGION_INFERRED",
+      "offers": 1,
+      "units": 0,
+      "models": [
+        "NVIDIA_A100"
+      ],
+      "min_price": null,
+      "fresh": 1,
+      "evidence": "OBSERVED"
+    },
+    {
+      "id": "akash:akash1lsqphmdf25rdm87zuhekeydv9pvtdzuqmwxlqg::US",
+      "provider": "akash:akash1lsqphmdf25rdm87zuhekeydv9pvtdzuqmwxlqg",
+      "region": "US",
+      "lat": 38,
+      "lon": -97,
+      "location_precision": "REGION_INFERRED",
+      "offers": 1,
+      "units": 0,
+      "models": [
+        "NVIDIA_A100"
+      ],
+      "min_price": null,
+      "fresh": 1,
+      "evidence": "OBSERVED"
+    },
+    {
+      "id": "akash:akash1eskq5dpjl2lffykc56vuj3je4pkxshd0apxq4v::US",
+      "provider": "akash:akash1eskq5dpjl2lffykc56vuj3je4pkxshd0apxq4v",
+      "region": "US",
+      "lat": 38,
+      "lon": -97,
+      "location_precision": "REGION_INFERRED",
+      "offers": 1,
+      "units": 0,
+      "models": [
+        "NVIDIA_H200"
+      ],
+      "min_price": null,
+      "fresh": 1,
+      "evidence": "OBSERVED"
+    },
+    {
+      "id": "akash:akash15pkdkewzarpsx42t98vzf45h42hlq6ra8w96hr::NL",
+      "provider": "akash:akash15pkdkewzarpsx42t98vzf45h42hlq6ra8w96hr",
+      "region": "NL",
+      "lat": 52,
+      "lon": 5,
+      "location_precision": "REGION_INFERRED",
+      "offers": 1,
+      "units": 0,
+      "models": [
+        "NVIDIA_H100"
+      ],
+      "min_price": null,
+      "fresh": 1,
+      "evidence": "OBSERVED"
+    },
+    {
+      "id": "akash:akash1svfr9xarfkcxwdnx32nvl8cs9rfruu4nd56c4f::NL",
+      "provider": "akash:akash1svfr9xarfkcxwdnx32nvl8cs9rfruu4nd56c4f",
+      "region": "NL",
+      "lat": 52,
+      "lon": 5,
+      "location_precision": "REGION_INFERRED",
+      "offers": 1,
+      "units": 0,
+      "models": [
+        "NVIDIA_H100"
+      ],
+      "min_price": null,
+      "fresh": 1,
+      "evidence": "OBSERVED"
+    },
+    {
+      "id": "akash:akash1swxj75e8tz2nuepnqdas787h3eqfmhyh8lak8g::GB",
+      "provider": "akash:akash1swxj75e8tz2nuepnqdas787h3eqfmhyh8lak8g",
+      "region": "GB",
+      "lat": 54,
+      "lon": -2,
+      "location_precision": "REGION_INFERRED",
+      "offers": 1,
+      "units": 0,
+      "models": [
+        "RTX3060"
+      ],
+      "min_price": null,
+      "fresh": 1,
+      "evidence": "OBSERVED"
+    },
+    {
+      "id": "akash:akash1sjwuwre4qprcaa34f6324yz7m8nn0awvc75gp5::VN",
+      "provider": "akash:akash1sjwuwre4qprcaa34f6324yz7m8nn0awvc75gp5",
+      "region": "VN",
+      "lat": 16,
+      "lon": 108,
+      "location_precision": "REGION_INFERRED",
+      "offers": 2,
+      "units": 0,
+      "models": [
+        "GTX1050",
+        "GTX1070TI"
+      ],
+      "min_price": null,
+      "fresh": 2,
+      "evidence": "OBSERVED"
+    },
+    {
+      "id": "akash:akash16yr3wxt97ae045a06kr3ycde9srcgpg8syjxxm::BE",
+      "provider": "akash:akash16yr3wxt97ae045a06kr3ycde9srcgpg8syjxxm",
+      "region": "BE",
+      "lat": 51,
+      "lon": 4,
+      "location_precision": "REGION_INFERRED",
+      "offers": 2,
+      "units": 0,
+      "models": [
+        "NVIDIA_V100",
+        "RTX6000"
+      ],
+      "min_price": null,
+      "fresh": 2,
+      "evidence": "OBSERVED"
+    },
+    {
+      "id": "akash:akash1nrpy6mahjk2ncgg7cklk6t9qfjxatmurt4y0y9::UNKNOWN",
+      "provider": "akash:akash1nrpy6mahjk2ncgg7cklk6t9qfjxatmurt4y0y9",
+      "region": "UNKNOWN",
+      "lat": null,
+      "lon": null,
+      "location_precision": "UNKNOWN",
+      "offers": 1,
+      "units": 0,
+      "models": [
+        "RTX5070"
+      ],
+      "min_price": null,
+      "fresh": 1,
+      "evidence": "OBSERVED"
+    },
+    {
+      "id": "akash:akash1cvcfyadrm6gcghzspyhacw924c90lwnjkhcglm::ua",
+      "provider": "akash:akash1cvcfyadrm6gcghzspyhacw924c90lwnjkhcglm",
+      "region": "ua",
+      "lat": 49,
+      "lon": 32,
+      "location_precision": "REGION_INFERRED",
+      "offers": 1,
+      "units": 0,
+      "models": [
+        "RTX4090"
+      ],
+      "min_price": null,
+      "fresh": 1,
+      "evidence": "OBSERVED"
+    },
+    {
+      "id": "akash:akash15uc29tz7l7umw77rh7l5mh90jzq4h8kqc36vu0::CH",
+      "provider": "akash:akash15uc29tz7l7umw77rh7l5mh90jzq4h8kqc36vu0",
+      "region": "CH",
+      "lat": 47,
+      "lon": 8,
+      "location_precision": "REGION_INFERRED",
+      "offers": 1,
+      "units": 0,
+      "models": [
+        "PRO6000WE"
+      ],
+      "min_price": null,
+      "fresh": 1,
+      "evidence": "OBSERVED"
+    },
+    {
+      "id": "akash:akash1hgulk6aekakqzc0v6wukrd3dy9n90f5gkl4ezk::PT",
+      "provider": "akash:akash1hgulk6aekakqzc0v6wukrd3dy9n90f5gkl4ezk",
+      "region": "PT",
+      "lat": 39,
+      "lon": -8,
+      "location_precision": "REGION_INFERRED",
+      "offers": 8,
+      "units": 0,
+      "models": [
+        "M4000",
+        "NVIDIA_T4",
+        "NVIDIA_V100",
+        "P4",
+        "P40",
+        "RTX3090TI",
+        "RTX4000ADA"
+      ],
+      "min_price": null,
+      "fresh": 8,
+      "evidence": "OBSERVED"
+    },
+    {
+      "id": "akash:akash1al463a2f6jvf506e73hx0329fwgwz66r7cpkhr::US",
+      "provider": "akash:akash1al463a2f6jvf506e73hx0329fwgwz66r7cpkhr",
+      "region": "US",
+      "lat": 38,
+      "lon": -97,
+      "location_precision": "REGION_INFERRED",
+      "offers": 1,
+      "units": 0,
+      "models": [
+        "RTX5090"
+      ],
+      "min_price": null,
+      "fresh": 1,
+      "evidence": "OBSERVED"
+    },
+    {
+      "id": "akash:akash12v6dhc8awlwhv438jjyw80eguhgtm735mfv3fx::US",
+      "provider": "akash:akash12v6dhc8awlwhv438jjyw80eguhgtm735mfv3fx",
+      "region": "US",
+      "lat": 38,
+      "lon": -97,
+      "location_precision": "REGION_INFERRED",
+      "offers": 1,
+      "units": 0,
+      "models": [
+        "NVIDIA_A100"
+      ],
+      "min_price": null,
+      "fresh": 1,
+      "evidence": "OBSERVED"
+    },
+    {
+      "id": "akash:akash1ta6d9l4ujhj6ztvveyjuyr3zha3te3txz5nr5d::US",
+      "provider": "akash:akash1ta6d9l4ujhj6ztvveyjuyr3zha3te3txz5nr5d",
+      "region": "US",
+      "lat": 38,
+      "lon": -97,
+      "location_precision": "REGION_INFERRED",
+      "offers": 1,
+      "units": 0,
+      "models": [
+        "NVIDIA_A100"
+      ],
+      "min_price": null,
+      "fresh": 1,
+      "evidence": "OBSERVED"
+    },
+    {
+      "id": "akash:akash17erkmem6xcugfnew2c0ujfqtet32j29ztk03jt::US",
+      "provider": "akash:akash17erkmem6xcugfnew2c0ujfqtet32j29ztk03jt",
+      "region": "US",
+      "lat": 38,
+      "lon": -97,
+      "location_precision": "REGION_INFERRED",
+      "offers": 1,
+      "units": 0,
+      "models": [
+        "NVIDIA_H100"
+      ],
+      "min_price": null,
+      "fresh": 1,
+      "evidence": "OBSERVED"
+    },
+    {
+      "id": "akash:akash1yvj7nqqzk9v850x60933xhlk2ql5upp5344sla::UNKNOWN",
+      "provider": "akash:akash1yvj7nqqzk9v850x60933xhlk2ql5upp5344sla",
+      "region": "UNKNOWN",
+      "lat": null,
+      "lon": null,
+      "location_precision": "UNKNOWN",
+      "offers": 1,
+      "units": 0,
+      "models": [
+        "GTX1050TI"
+      ],
+      "min_price": null,
+      "fresh": 1,
+      "evidence": "OBSERVED"
+    },
+    {
+      "id": "akash:akash1evr5r8r8zgxddvhru3t0l8q079a94ew8hcgwdd::RU",
+      "provider": "akash:akash1evr5r8r8zgxddvhru3t0l8q079a94ew8hcgwdd",
+      "region": "RU",
+      "lat": 56,
+      "lon": 38,
+      "location_precision": "REGION_INFERRED",
+      "offers": 1,
+      "units": 0,
+      "models": [
+        "NVIDIA_H200"
+      ],
+      "min_price": null,
+      "fresh": 1,
+      "evidence": "OBSERVED"
+    },
+    {
+      "id": "akash:akash1p5qkxeu3hcxzx9nvfvva93pyvxcyqduly9udz9::US",
+      "provider": "akash:akash1p5qkxeu3hcxzx9nvfvva93pyvxcyqduly9udz9",
+      "region": "US",
+      "lat": 38,
+      "lon": -97,
+      "location_precision": "REGION_INFERRED",
+      "offers": 3,
+      "units": 0,
+      "models": [
+        "RTX3090",
+        "RTX3090TI",
+        "RTX5090"
+      ],
+      "min_price": null,
+      "fresh": 3,
+      "evidence": "OBSERVED"
+    },
+    {
+      "id": "akash:akash1am3sv9ac6yq6a4s2hkkcn6sd6723fpkp3en08s::US",
+      "provider": "akash:akash1am3sv9ac6yq6a4s2hkkcn6sd6723fpkp3en08s",
+      "region": "US",
+      "lat": 38,
+      "lon": -97,
+      "location_precision": "REGION_INFERRED",
+      "offers": 1,
+      "units": 0,
+      "models": [
+        "RTX4090"
+      ],
+      "min_price": null,
+      "fresh": 1,
+      "evidence": "OBSERVED"
+    },
+    {
+      "id": "akash:akash1rja3y2ctj3tzmesvh0zfhzzx95rfjw405hwt8d::UA",
+      "provider": "akash:akash1rja3y2ctj3tzmesvh0zfhzzx95rfjw405hwt8d",
+      "region": "UA",
+      "lat": 49,
+      "lon": 32,
+      "location_precision": "REGION_INFERRED",
+      "offers": 1,
+      "units": 0,
+      "models": [
+        "RTX3090"
+      ],
+      "min_price": null,
+      "fresh": 1,
+      "evidence": "OBSERVED"
+    },
+    {
+      "id": "akash:akash19tp6w64zvdvdh26pv5lyf4f40llnqthgfy0t48::CH",
+      "provider": "akash:akash19tp6w64zvdvdh26pv5lyf4f40llnqthgfy0t48",
+      "region": "CH",
+      "lat": 47,
+      "lon": 8,
+      "location_precision": "REGION_INFERRED",
+      "offers": 1,
+      "units": 0,
+      "models": [
+        "P2000"
+      ],
+      "min_price": null,
+      "fresh": 1,
+      "evidence": "OBSERVED"
+    },
+    {
+      "id": "akash:akash17r6r9u364t49k7qdef52qtm6wm5mcn0lpzfgnv::TH",
+      "provider": "akash:akash17r6r9u364t49k7qdef52qtm6wm5mcn0lpzfgnv",
+      "region": "TH",
+      "lat": 15,
+      "lon": 101,
+      "location_precision": "REGION_INFERRED",
+      "offers": 1,
+      "units": 0,
+      "models": [
+        "NVIDIA_H100"
+      ],
+      "min_price": null,
+      "fresh": 1,
+      "evidence": "OBSERVED"
+    },
+    {
+      "id": "akash:akash1ts88ayj8lg59ta8zvz0ekk099f8zrvezvm3kvc::FI",
+      "provider": "akash:akash1ts88ayj8lg59ta8zvz0ekk099f8zrvezvm3kvc",
+      "region": "FI",
+      "lat": 64,
+      "lon": 26,
+      "location_precision": "REGION_INFERRED",
+      "offers": 1,
+      "units": 0,
+      "models": [
+        "PRO6000MQ"
+      ],
+      "min_price": null,
+      "fresh": 1,
+      "evidence": "OBSERVED"
+    },
+    {
+      "id": "akash:akash1nu08pwlhtu0g6ufj6txqjw4jwl08yhtefl0wvg::US",
+      "provider": "akash:akash1nu08pwlhtu0g6ufj6txqjw4jwl08yhtefl0wvg",
+      "region": "US",
+      "lat": 38,
+      "lon": -97,
+      "location_precision": "REGION_INFERRED",
+      "offers": 1,
+      "units": 0,
+      "models": [
+        "NVIDIA_A100"
+      ],
+      "min_price": null,
+      "fresh": 1,
+      "evidence": "OBSERVED"
+    },
+    {
+      "id": "akash:akash1dudfnsqwfecytfqxwvnfc7eqc5ca429zfkhwyd::AU",
+      "provider": "akash:akash1dudfnsqwfecytfqxwvnfc7eqc5ca429zfkhwyd",
+      "region": "AU",
+      "lat": -25,
+      "lon": 134,
+      "location_precision": "REGION_INFERRED",
+      "offers": 1,
+      "units": 0,
+      "models": [
+        "RTX4080"
+      ],
+      "min_price": null,
+      "fresh": 1,
+      "evidence": "OBSERVED"
+    },
+    {
+      "id": "akash:akash1hauc7vvjp6k7fdjvpxq5r04gj70ekkfpmx6z6m::us",
+      "provider": "akash:akash1hauc7vvjp6k7fdjvpxq5r04gj70ekkfpmx6z6m",
+      "region": "us",
+      "lat": 38,
+      "lon": -97,
+      "location_precision": "REGION_INFERRED",
+      "offers": 1,
+      "units": 0,
+      "models": [
+        "RTX5090"
+      ],
+      "min_price": null,
+      "fresh": 1,
+      "evidence": "OBSERVED"
+    },
+    {
+      "id": "akash:akash1ucc36zddedvmjynav5r036406jwms0wnh4df7p::BG",
+      "provider": "akash:akash1ucc36zddedvmjynav5r036406jwms0wnh4df7p",
+      "region": "BG",
+      "lat": 43,
+      "lon": 25,
+      "location_precision": "REGION_INFERRED",
+      "offers": 1,
+      "units": 0,
+      "models": [
+        "RTX4090"
+      ],
+      "min_price": null,
+      "fresh": 1,
+      "evidence": "OBSERVED"
+    },
+    {
+      "id": "akash:akash1wcuwjuu59t22xp56a40jg3dty64xlyp4wkqcwd::US",
+      "provider": "akash:akash1wcuwjuu59t22xp56a40jg3dty64xlyp4wkqcwd",
+      "region": "US",
+      "lat": 38,
+      "lon": -97,
+      "location_precision": "REGION_INFERRED",
+      "offers": 1,
+      "units": 0,
+      "models": [
+        "PRO6000SE"
+      ],
+      "min_price": null,
+      "fresh": 1,
+      "evidence": "OBSERVED"
+    },
+    {
+      "id": "akash:akash1uezxmc39c9uky9plqdvmnzp7yfwpyamjtq9g2w::US",
+      "provider": "akash:akash1uezxmc39c9uky9plqdvmnzp7yfwpyamjtq9g2w",
+      "region": "US",
+      "lat": 38,
+      "lon": -97,
+      "location_precision": "REGION_INFERRED",
+      "offers": 1,
+      "units": 0,
+      "models": [
+        "PRO6000SE"
+      ],
+      "min_price": null,
+      "fresh": 1,
+      "evidence": "OBSERVED"
+    },
+    {
+      "id": "akash:akash1qp62xdhxrn4n7fs07scstryyt87pydg4ve849v::US",
+      "provider": "akash:akash1qp62xdhxrn4n7fs07scstryyt87pydg4ve849v",
+      "region": "US",
+      "lat": 38,
+      "lon": -97,
+      "location_precision": "REGION_INFERRED",
+      "offers": 1,
+      "units": 0,
+      "models": [
+        "NVIDIA_B300"
+      ],
+      "min_price": null,
+      "fresh": 1,
+      "evidence": "OBSERVED"
+    },
+    {
+      "id": "runpod::UNKNOWN",
+      "provider": "runpod",
+      "region": "UNKNOWN",
+      "lat": null,
+      "lon": null,
+      "location_precision": "UNKNOWN",
+      "offers": 49,
+      "units": 0,
+      "models": [
+        "AMD_MI300X",
+        "NVIDIA_A100",
+        "NVIDIA_A40",
+        "NVIDIA_B200",
+        "NVIDIA_B300",
+        "NVIDIA_GEFORCE_RTX_3070",
+        "NVIDIA_GEFORCE_RTX_3080",
+        "NVIDIA_GEFORCE_RTX_3080_TI",
+        "NVIDIA_GEFORCE_RTX_4070_TI",
+        "NVIDIA_GEFORCE_RTX_4080",
+        "NVIDIA_GEFORCE_RTX_4080_SUPER",
+        "NVIDIA_GEFORCE_RTX_5080",
+        "NVIDIA_H100",
+        "NVIDIA_H200",
+        "NVIDIA_L4",
+        "NVIDIA_L40",
+        "NVIDIA_L40S",
+        "NVIDIA_RTX_2000_ADA_GENERATION",
+        "NVIDIA_RTX_3090",
+        "NVIDIA_RTX_4000_ADA_GENERATION",
+        "NVIDIA_RTX_4000_SFF_ADA_GENERATION",
+        "NVIDIA_RTX_4090",
+        "NVIDIA_RTX_5000_ADA_GENERATION",
+        "NVIDIA_RTX_5090",
+        "NVIDIA_RTX_6000_ADA_GENERATION",
+        "NVIDIA_RTX_A2000",
+        "NVIDIA_RTX_A4000",
+        "NVIDIA_RTX_A4500",
+        "NVIDIA_RTX_A5000",
+        "NVIDIA_RTX_A6000",
+        "NVIDIA_RTX_PRO_4000_BLACKWELL",
+        "NVIDIA_RTX_PRO_4500_BLACKWELL",
+        "NVIDIA_RTX_PRO_4500_BLACKWELL_SERVER_EDITION",
+        "NVIDIA_RTX_PRO_5000_BLACKWELL",
+        "NVIDIA_RTX_PRO_6000_BLACKWELL_MAX_Q_WORKSTATION_EDITION",
+        "NVIDIA_RTX_PRO_6000_BLACKWELL_SERVER_EDITION",
+        "NVIDIA_RTX_PRO_6000_BLACKWELL_SERVER_EDITION_MIG_1G_24GB",
+        "NVIDIA_RTX_PRO_6000_BLACKWELL_SERVER_EDITION_MIG_2G_48GB",
+        "NVIDIA_RTX_PRO_6000_BLACKWELL_WORKSTATION_EDITION",
+        "NVIDIA_V100",
+        "UNKNOWN"
+      ],
+      "min_price": 0.12,
+      "fresh": 49,
+      "evidence": "OBSERVED"
+    },
+    {
+      "id": "vast::South Korea, KR",
+      "provider": "vast",
+      "region": "South Korea, KR",
+      "lat": 36,
+      "lon": 128,
+      "location_precision": "REGION_INFERRED",
+      "offers": 25,
+      "units": 35,
+      "models": [
+        "GTX_1070",
+        "GTX_1070_TI",
+        "GTX_1080",
+        "GTX_1080_TI",
+        "GTX_1660_S",
+        "GTX_TITAN_X",
+        "RTX_2060",
+        "RTX_3060",
+        "RTX_3060_TI",
+        "RTX_3080",
+        "TITAN_RTX",
+        "TITAN_V",
+        "TITAN_XP"
+      ],
+      "min_price": 0.04777777777777778,
+      "fresh": 25,
+      "evidence": "OBSERVED"
+    },
+    {
+      "id": "vast::British Columbia, CA",
+      "provider": "vast",
+      "region": "British Columbia, CA",
+      "lat": 54,
+      "lon": -125,
+      "location_precision": "REGION_INFERRED",
+      "offers": 1,
+      "units": 1,
+      "models": [
+        "RTX_4060"
+      ],
+      "min_price": 0.05318518518518518,
+      "fresh": 1,
+      "evidence": "OBSERVED"
+    },
+    {
+      "id": "vast::Quebec, CA",
+      "provider": "vast",
+      "region": "Quebec, CA",
+      "lat": 53,
+      "lon": -71,
+      "location_precision": "REGION_INFERRED",
+      "offers": 5,
+      "units": 5,
+      "models": [
+        "RTX_2080_TI",
+        "RTX_3060",
+        "RTX_3070_TI",
+        "RTX_3080_TI",
+        "RTX_5060"
+      ],
+      "min_price": 0.05555555555555556,
+      "fresh": 5,
+      "evidence": "OBSERVED"
+    },
+    {
+      "id": "vast::California, US",
+      "provider": "vast",
+      "region": "California, US",
+      "lat": 37,
+      "lon": -120,
+      "location_precision": "REGION_INFERRED",
+      "offers": 7,
+      "units": 11,
+      "models": [
+        "NVIDIA_T4",
+        "QUADRO_P4000",
+        "RTX_2080_TI",
+        "RTX_4060_TI",
+        "RTX_4070S",
+        "RTX_5060"
+      ],
+      "min_price": 0.05518518518518519,
+      "fresh": 7,
+      "evidence": "OBSERVED"
+    },
+    {
+      "id": "vast::Illinois, US",
+      "provider": "vast",
+      "region": "Illinois, US",
+      "lat": 38,
+      "lon": -97,
+      "location_precision": "REGION_INFERRED",
+      "offers": 1,
+      "units": 1,
+      "models": [
+        "RTX_3070"
+      ],
+      "min_price": 0.06074074074074074,
+      "fresh": 1,
+      "evidence": "OBSERVED"
+    },
+    {
+      "id": "vast::Poland, PL",
+      "provider": "vast",
+      "region": "Poland, PL",
+      "lat": 52,
+      "lon": 20,
+      "location_precision": "REGION_INFERRED",
+      "offers": 5,
+      "units": 6,
+      "models": [
+        "RTX_2060",
+        "RTX_3060",
+        "RTX_5060_TI",
+        "RTX_A4000"
+      ],
+      "min_price": 0.06074074074074075,
+      "fresh": 5,
+      "evidence": "OBSERVED"
+    },
+    {
+      "id": "vast::, US",
+      "provider": "vast",
+      "region": ", US",
+      "lat": 38,
+      "lon": -97,
+      "location_precision": "REGION_INFERRED",
+      "offers": 2,
+      "units": 3,
+      "models": [
+        "RTX_4060_TI",
+        "RTX_4070S"
+      ],
+      "min_price": 0.06296296296296297,
+      "fresh": 2,
+      "evidence": "OBSERVED"
+    },
+    {
+      "id": "vast::Saskatchewan, CA",
+      "provider": "vast",
+      "region": "Saskatchewan, CA",
+      "lat": 56,
+      "lon": -106,
+      "location_precision": "REGION_INFERRED",
+      "offers": 1,
+      "units": 1,
+      "models": [
+        "GTX_1660_TI"
+      ],
+      "min_price": 0.0651851851851852,
+      "fresh": 1,
+      "evidence": "OBSERVED"
+    },
+    {
+      "id": "vast::Vietnam, VN",
+      "provider": "vast",
+      "region": "Vietnam, VN",
+      "lat": 16,
+      "lon": 108,
+      "location_precision": "REGION_INFERRED",
+      "offers": 2,
+      "units": 2,
+      "models": [
+        "RTX_2060S",
+        "RTX_5060_TI"
+      ],
+      "min_price": 0.06622222222222222,
+      "fresh": 2,
+      "evidence": "OBSERVED"
+    },
+    {
+      "id": "vast::Thailand, TH",
+      "provider": "vast",
+      "region": "Thailand, TH",
+      "lat": 15,
+      "lon": 101,
+      "location_precision": "REGION_INFERRED",
+      "offers": 5,
+      "units": 6,
+      "models": [
+        "RTX_2080_TI",
+        "RTX_3060",
+        "TESLA_P40"
+      ],
+      "min_price": 0.0651111111111111,
+      "fresh": 5,
+      "evidence": "OBSERVED"
+    },
+    {
+      "id": "vast::New Zealand, NZ",
+      "provider": "vast",
+      "region": "New Zealand, NZ",
+      "lat": -41,
+      "lon": 174,
+      "location_precision": "REGION_INFERRED",
+      "offers": 3,
+      "units": 4,
+      "models": [
+        "RTX_3060_LAPTOP"
+      ],
+      "min_price": 0.06814814814814815,
+      "fresh": 3,
+      "evidence": "OBSERVED"
+    },
+    {
+      "id": "vast::United Kingdom, GB",
+      "provider": "vast",
+      "region": "United Kingdom, GB",
+      "lat": 54,
+      "lon": -2,
+      "location_precision": "REGION_INFERRED",
+      "offers": 1,
+      "units": 1,
+      "models": [
+        "GTX_1660"
+      ],
+      "min_price": 0.07037037037037037,
+      "fresh": 1,
+      "evidence": "OBSERVED"
+    },
+    {
+      "id": "vast::India, IN",
+      "provider": "vast",
+      "region": "India, IN",
+      "lat": 21,
+      "lon": 79,
+      "location_precision": "REGION_INFERRED",
+      "offers": 2,
+      "units": 3,
+      "models": [
+        "RTX_5060"
+      ],
+      "min_price": 0.07237037037037036,
+      "fresh": 2,
+      "evidence": "OBSERVED"
+    },
+    {
+      "id": "vast::Florida, US",
+      "provider": "vast",
+      "region": "Florida, US",
+      "lat": 28,
+      "lon": -82,
+      "location_precision": "REGION_INFERRED",
+      "offers": 2,
+      "units": 2,
+      "models": [
+        "RTX_3060",
+        "RTX_3080"
+      ],
+      "min_price": 0.07955555555555556,
+      "fresh": 2,
+      "evidence": "OBSERVED"
+    },
+    {
+      "id": "vast::Shanghai, CN",
+      "provider": "vast",
+      "region": "Shanghai, CN",
+      "lat": 31,
+      "lon": 121,
+      "location_precision": "REGION_INFERRED",
+      "offers": 2,
+      "units": 6,
+      "models": [
+        "GTX_1660_S"
+      ],
+      "min_price": 0.04005555555555556,
+      "fresh": 2,
+      "evidence": "OBSERVED"
+    },
+    {
+      "id": "vast::Australia, AU",
+      "provider": "vast",
+      "region": "Australia, AU",
+      "lat": -25,
+      "lon": 134,
+      "location_precision": "REGION_INFERRED",
+      "offers": 1,
+      "units": 1,
+      "models": [
+        "RTX_A4000"
+      ],
+      "min_price": 0.08222222222222222,
+      "fresh": 1,
+      "evidence": "OBSERVED"
+    },
+    {
+      "id": "vast::Spain, ES",
+      "provider": "vast",
+      "region": "Spain, ES",
+      "lat": 40,
+      "lon": -4,
+      "location_precision": "REGION_INFERRED",
+      "offers": 4,
+      "units": 4,
+      "models": [
+        "Q_RTX_4000",
+        "RTX_3080",
+        "RTX_5060_TI"
+      ],
+      "min_price": 0.08222222222222222,
+      "fresh": 4,
+      "evidence": "OBSERVED"
+    },
+    {
+      "id": "vast::Norway, NO",
+      "provider": "vast",
+      "region": "Norway, NO",
+      "lat": 62,
+      "lon": 10,
+      "location_precision": "REGION_INFERRED",
+      "offers": 4,
+      "units": 6,
+      "models": [
+        "GTX_1060",
+        "RTX_4000ADA",
+        "RTX_A2000"
+      ],
+      "min_price": 0.06851851851851852,
+      "fresh": 4,
+      "evidence": "OBSERVED"
+    },
+    {
+      "id": "vast::Kentucky, US",
+      "provider": "vast",
+      "region": "Kentucky, US",
+      "lat": 38,
+      "lon": -97,
+      "location_precision": "REGION_INFERRED",
+      "offers": 2,
+      "units": 2,
+      "models": [
+        "RTX_4060_TI"
+      ],
+      "min_price": 0.09555555555555556,
+      "fresh": 2,
+      "evidence": "OBSERVED"
+    },
+    {
+      "id": "vast::Argentina, AR",
+      "provider": "vast",
+      "region": "Argentina, AR",
+      "lat": -34,
+      "lon": -64,
+      "location_precision": "REGION_INFERRED",
+      "offers": 1,
+      "units": 1,
+      "models": [
+        "RTX_3060_TI"
+      ],
+      "min_price": 0.09564444444444445,
+      "fresh": 1,
+      "evidence": "OBSERVED"
+    },
+    {
+      "id": "vast::Texas, US",
+      "provider": "vast",
+      "region": "Texas, US",
+      "lat": 31,
+      "lon": -100,
+      "location_precision": "REGION_INFERRED",
+      "offers": 4,
+      "units": 4,
+      "models": [
+        "NVIDIA_V100",
+        "RTX_5070",
+        "TESLA_P100"
+      ],
+      "min_price": 0.09703703703703705,
+      "fresh": 4,
+      "evidence": "OBSERVED"
+    },
+    {
+      "id": "vast::Japan, JP",
+      "provider": "vast",
+      "region": "Japan, JP",
+      "lat": 36,
+      "lon": 138,
+      "location_precision": "REGION_INFERRED",
+      "offers": 2,
+      "units": 2,
+      "models": [
+        "RTX_3050",
+        "RTX_4080S"
+      ],
+      "min_price": 0.10841481481481481,
+      "fresh": 2,
+      "evidence": "OBSERVED"
+    },
+    {
+      "id": "vast::Czechia, CZ",
+      "provider": "vast",
+      "region": "Czechia, CZ",
+      "lat": null,
+      "lon": null,
+      "location_precision": "UNKNOWN",
+      "offers": 1,
+      "units": 1,
+      "models": [
+        "RTX_3060"
+      ],
+      "min_price": 0.1088888888888889,
+      "fresh": 1,
+      "evidence": "OBSERVED"
+    },
+    {
+      "id": "vast::Ireland, IE",
+      "provider": "vast",
+      "region": "Ireland, IE",
+      "lat": null,
+      "lon": null,
+      "location_precision": "UNKNOWN",
+      "offers": 1,
+      "units": 1,
+      "models": [
+        "RTX_4070_TI"
+      ],
+      "min_price": 0.1088888888888889,
+      "fresh": 1,
+      "evidence": "OBSERVED"
+    },
+    {
+      "id": "vast::Mexico, MX",
+      "provider": "vast",
+      "region": "Mexico, MX",
+      "lat": 23,
+      "lon": -102,
+      "location_precision": "REGION_INFERRED",
+      "offers": 1,
+      "units": 1,
+      "models": [
+        "RTX_4060_TI"
+      ],
+      "min_price": 0.1088888888888889,
+      "fresh": 1,
+      "evidence": "OBSERVED"
+    },
+    {
+      "id": "vast::South Carolina, US",
+      "provider": "vast",
+      "region": "South Carolina, US",
+      "lat": 38,
+      "lon": -97,
+      "location_precision": "REGION_INFERRED",
+      "offers": 2,
+      "units": 2,
+      "models": [
+        "RTX_3070_TI",
+        "RTX_3080_TI"
+      ],
+      "min_price": 0.12222222222222223,
+      "fresh": 2,
+      "evidence": "OBSERVED"
+    },
+    {
+      "id": "vast::Maryland, US",
+      "provider": "vast",
+      "region": "Maryland, US",
+      "lat": 38,
+      "lon": -97,
+      "location_precision": "REGION_INFERRED",
+      "offers": 1,
+      "units": 1,
+      "models": [
+        "RTX_2080_TI"
+      ],
+      "min_price": 0.12222222222222223,
+      "fresh": 1,
+      "evidence": "OBSERVED"
+    },
+    {
+      "id": "vast::Minnesota, US",
+      "provider": "vast",
+      "region": "Minnesota, US",
+      "lat": 38,
+      "lon": -97,
+      "location_precision": "REGION_INFERRED",
+      "offers": 2,
+      "units": 2,
+      "models": [
+        "Q_RTX_6000",
+        "RTX_4070_TI"
+      ],
+      "min_price": 0.1348148148148148,
+      "fresh": 2,
+      "evidence": "OBSERVED"
+    },
+    {
+      "id": "vast::Taiwan, TW",
+      "provider": "vast",
+      "region": "Taiwan, TW",
+      "lat": null,
+      "lon": null,
+      "location_precision": "UNKNOWN",
+      "offers": 2,
+      "units": 2,
+      "models": [
+        "NVIDIA_RTX_3090"
+      ],
+      "min_price": 0.13555555555555554,
+      "fresh": 2,
+      "evidence": "OBSERVED"
+    },
+    {
+      "id": "vast::Kansas, US",
+      "provider": "vast",
+      "region": "Kansas, US",
+      "lat": 38,
+      "lon": -97,
+      "location_precision": "REGION_INFERRED",
+      "offers": 1,
+      "units": 1,
+      "models": [
+        "RTX_5070_TI"
+      ],
+      "min_price": 0.1542222222222222,
+      "fresh": 1,
+      "evidence": "OBSERVED"
+    },
+    {
+      "id": "vast::France, FR",
+      "provider": "vast",
+      "region": "France, FR",
+      "lat": 46,
+      "lon": 2,
+      "location_precision": "REGION_INFERRED",
+      "offers": 1,
+      "units": 1,
+      "models": [
+        "RTX_4080S"
+      ],
+      "min_price": 0.16148148148148148,
+      "fresh": 1,
+      "evidence": "OBSERVED"
+    },
+    {
+      "id": "vast::Alberta, CA",
+      "provider": "vast",
+      "region": "Alberta, CA",
+      "lat": 55,
+      "lon": -115,
+      "location_precision": "REGION_INFERRED",
+      "offers": 1,
+      "units": 1,
+      "models": [
+        "NVIDIA_V100"
+      ],
+      "min_price": 0.16177777777777777,
+      "fresh": 1,
+      "evidence": "OBSERVED"
+    },
+    {
+      "id": "vast::Virginia, US",
+      "provider": "vast",
+      "region": "Virginia, US",
+      "lat": 38,
+      "lon": -97,
+      "location_precision": "REGION_INFERRED",
+      "offers": 2,
+      "units": 4,
+      "models": [
+        "RTX_3070",
+        "RTX_5060_TI"
+      ],
+      "min_price": 0.08185185185185186,
+      "fresh": 2,
+      "evidence": "OBSERVED"
+    },
+    {
+      "id": "vast::Ukraine, UA",
+      "provider": "vast",
+      "region": "Ukraine, UA",
+      "lat": 49,
+      "lon": 32,
+      "location_precision": "REGION_INFERRED",
+      "offers": 1,
+      "units": 1,
+      "models": [
+        "RTX_5070"
+      ],
+      "min_price": 0.16444444444444445,
+      "fresh": 1,
+      "evidence": "OBSERVED"
+    },
+    {
+      "id": "vast::Denmark, DK",
+      "provider": "vast",
+      "region": "Denmark, DK",
+      "lat": null,
+      "lon": null,
+      "location_precision": "UNKNOWN",
+      "offers": 1,
+      "units": 2,
+      "models": [
+        "RTX_5060_TI"
+      ],
+      "min_price": 0.08696296296296296,
+      "fresh": 1,
+      "evidence": "OBSERVED"
+    },
+    {
+      "id": "vast::Iceland, IS",
+      "provider": "vast",
+      "region": "Iceland, IS",
+      "lat": null,
+      "lon": null,
+      "location_precision": "UNKNOWN",
+      "offers": 1,
+      "units": 1,
+      "models": [
+        "RTX_A4000"
+      ],
+      "min_price": 0.17555555555555555,
+      "fresh": 1,
+      "evidence": "OBSERVED"
+    }
+  ],
+  "events": {
+    "OFFER_ADDED": 1646,
+    "OFFER_CHANGED": 2590,
+    "OFFER_REMOVED": 1451
+  },
+  "boundary": "OBSERVED ONLY · NOT OWNED · NOT ADMITTED · NOT SCHEDULABLE",
+  "generated_at": "2026-08-31T12:49:12.952402+00:00",
+  "publication_mode": "STATIC_READ_ONLY_SNAPSHOT",
+  "public_refresh_note": "This page is a published evidence snapshot, not a direct Provider connection."
+}
